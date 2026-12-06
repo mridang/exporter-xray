@@ -64,3 +64,7 @@ export type Level = "mid" | "high";
 export function label(level: "mid" | "high"): string {
   return level;
 }
+
+export function scale(value: number): number {
+  return value * 2;
+}
