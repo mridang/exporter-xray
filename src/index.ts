@@ -72,3 +72,9 @@ export function scale(value: number, unit: string, factor?: number): number | un
 export function wrap<T extends object>(value: T): { value: T } {
   return { value };
 }
+
+export class Greeter {
+  greet(name: string): string {
+    return name;
+  }
+}
