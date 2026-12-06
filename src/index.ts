@@ -78,3 +78,7 @@ export class Greeter {
     return name;
   }
 }
+
+export interface Named {
+  greet(name: string): string;
+}
