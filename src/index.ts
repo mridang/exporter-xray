@@ -51,3 +51,5 @@ export type {
   XrayTraceDataSegmentDocument,
 } from './xray.document.js';
 export { default as XraySpanExporter } from './xray.exporter.js';
+
+export type Scalar = string | number | boolean;
