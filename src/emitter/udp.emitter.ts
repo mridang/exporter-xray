@@ -109,7 +109,7 @@ export class UDPDaemonSegmentEmitter implements SegmentEmitter {
    * process.env.AWS_XRAY_DAEMON_ADDRESS = '10.0.0.5:2001';
    * ```
    */
-  private processAddress(address: string): void {
+  public processAddress(address: string): void {
     if (!address.includes(':')) {
       throw new Error(
         'Invalid Daemon Address. You must specify an IP and port.',
