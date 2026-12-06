@@ -1,5 +1,5 @@
 /**
- * Public entry point that re-exports the exporter, parsers, emitters and types.
+ * Public entry point that re-exports the exporter, its parsers, emitters and types.
  * @file
  */
 
