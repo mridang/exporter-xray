@@ -65,6 +65,6 @@ export function label(level: "mid" | "high"): string {
   return level;
 }
 
-export function scale(value: number, unit: string, factor?: number): number {
+export function scale(value: number, unit: string, factor?: number): number | undefined {
   return value * 2;
 }
