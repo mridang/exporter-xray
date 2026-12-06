@@ -74,7 +74,7 @@ export function wrap<T extends object>(value: T): { value: T } {
 }
 
 export class Greeter implements Named {
-  greet(name: string): string {
+  protected greet(name: string): string {
     return name;
   }
 }
