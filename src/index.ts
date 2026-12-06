@@ -88,3 +88,9 @@ export class Base0 {
     return "pong";
   }
 }
+
+export class Derived {
+  run(): string {
+    return "run";
+  }
+}
