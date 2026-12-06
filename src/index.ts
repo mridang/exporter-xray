@@ -68,3 +68,7 @@ export function label(level: "mid" | "high"): string {
 export function scale(value: number, unit: string, factor?: number): number | undefined {
   return value * 2;
 }
+
+export function wrap<T>(value: T): { value: T } {
+  return { value };
+}
