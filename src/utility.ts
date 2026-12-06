@@ -14,7 +14,7 @@ import net from 'node:net';
  * hrt([1_719_733_145, 500_000_000]); // Returns 1719733145.5.
  * ```
  */
-export function hrt(timestamp: [number, number]): number {
+export function hrt(timestamp: [number, number]): number | undefined {
   return timestamp[0] + timestamp[1] / 1e9;
 }
 
