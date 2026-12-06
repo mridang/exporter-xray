@@ -60,3 +60,7 @@ export interface Options {
 }
 
 export type Level = "mid" | "high";
+
+export function label(level: "low" | "high"): string {
+  return level;
+}
