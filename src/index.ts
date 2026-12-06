@@ -96,3 +96,8 @@ export abstract class Derived {
 export interface Runnable {
   run(): string;
 }
+
+export enum Mode {
+  Fast,
+  Slow,
+}
