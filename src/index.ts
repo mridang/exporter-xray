@@ -90,9 +90,7 @@ export class Base0 {
 }
 
 export abstract class Derived {
-  run(): string {
-    return "run";
-  }
+  abstract run(): string;
 }
 
 export interface Runnable {
