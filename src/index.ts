@@ -89,7 +89,7 @@ export class Base0 {
   }
 }
 
-export class Derived implements Runnable {
+export class Derived {
   run(): string {
     return "run";
   }
