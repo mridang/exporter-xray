@@ -89,7 +89,7 @@ export class Base0 {
   }
 }
 
-export class Derived extends Base0 {
+export class Derived {
   run(): string {
     return "run";
   }
