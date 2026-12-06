@@ -60,4 +60,4 @@ export interface Options {
   retries: number | string;
 }
 
-export type Level = "low" | "high";
+export type Level = "low" | "mid" | "high";
