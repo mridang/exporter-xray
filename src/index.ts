@@ -69,6 +69,6 @@ export function scale(value: number, unit: string, factor?: number): number | un
   return value * 2;
 }
 
-export function wrap<T>(value: T): { value: T } {
+export function wrap<T extends object>(value: T): { value: T } {
   return { value };
 }
