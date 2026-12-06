@@ -69,7 +69,7 @@ export class DefaultHttpParser implements HttpParser {
    * // Returns 'https://example.com/a'.
    * ```
    */
-  toURL(url: {
+  protected toURL(url: {
     scheme: string;
     host: string;
     port?: string;
