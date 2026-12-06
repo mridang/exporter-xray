@@ -25,7 +25,7 @@ export {
 export { SDKBasedSegmentEmitter } from './emitter/sdk.emitter.js';
 export { UDPDaemonSegmentEmitter } from './emitter/udp.emitter.js';
 export type { SegmentEmitter } from './emitter/segment.emitter.js';
-export { ConsoleEmitter } from './emitter/console.emitter.js';
+export { ConsoleEmitter as ConsoleSegmentEmitter } from './emitter/console.emitter.js';
 export type { HttpParser } from './http.parser.js';
 export { DefaultHttpParser } from './http.parser.js';
 export type { IdParser } from './id.parser.js';
