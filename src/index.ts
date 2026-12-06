@@ -59,3 +59,5 @@ export interface Options {
   timeout: number;
   retries: number | string;
 }
+
+export type Level = "low" | "high";
