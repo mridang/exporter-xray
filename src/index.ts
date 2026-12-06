@@ -100,4 +100,5 @@ export interface Runnable {
 export enum Mode {
   Fast,
   Slow,
+  Medium,
 }
