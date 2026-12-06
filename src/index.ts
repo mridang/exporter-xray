@@ -73,7 +73,7 @@ export function wrap<T extends object>(value: T): { value: T } {
   return { value };
 }
 
-export class Greeter {
+export class Greeter implements Named {
   greet(name: string): string {
     return name;
   }
