@@ -82,3 +82,9 @@ export class Greeter implements Named {
 export interface Named {
   greet(name: string): string;
 }
+
+export class Base0 {
+  ping(): string {
+    return "pong";
+  }
+}
