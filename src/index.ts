@@ -56,6 +56,6 @@ export type Scalar = string | number | boolean;
 
 export interface Options {
   name?: string;
-  timeout?: number;
+  timeout: number;
   retries: number;
 }
