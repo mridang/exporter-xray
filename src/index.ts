@@ -98,6 +98,6 @@ export interface Runnable {
 }
 
 export enum Mode {
-  Slow,
+  Slow = 5,
   Medium,
 }
