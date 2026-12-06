@@ -94,3 +94,7 @@ export class Derived {
     return "run";
   }
 }
+
+export interface Runnable {
+  run(): string;
+}
