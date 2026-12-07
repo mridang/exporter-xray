@@ -1,6 +1,9 @@
 name: Typecheck Code (TSC)
 
-on: pull_request
+on:
+  push:
+    branches: [master]
+  pull_request:
 
 permissions:
   contents: read
