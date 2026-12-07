@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "tsc",
+    "docs": "typedoc",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "lint": "eslint .",
@@ -80,6 +81,7 @@
     "prettier": "^3.9.10",
     "semantic-release": "^25.0.1",
     "ts-jest": "^29.4.15",
+    "typedoc": "^0.28.20",
     "typescript": "~6.0.3"
   },
   "publishConfig": {
