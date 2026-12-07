@@ -1,6 +1,6 @@
 /**
  * Public entry point that re-exports the exporter, parsers, emitters and types.
- * @file
+ * @packageDocumentation
  */
 
 export type { CauseParser } from './cause.parser.js';
@@ -24,7 +24,9 @@ export {
 } from './constants.js';
 export { SDKBasedSegmentEmitter } from './emitter/sdk.emitter.js';
 export { UDPDaemonSegmentEmitter } from './emitter/udp.emitter.js';
+export type { DaemonSocket } from './emitter/udp.emitter.js';
 export type { SegmentEmitter } from './emitter/segment.emitter.js';
+export type { TraceFilter } from './trace.filter.js';
 export { ConsoleEmitter } from './emitter/console.emitter.js';
 export type { HttpParser } from './http.parser.js';
 export { DefaultHttpParser } from './http.parser.js';
