@@ -3,7 +3,7 @@
  * @packageDocumentation
  */
 
-export type { CauseParser } from './cause.parser.js';
+export type { CauseParser as CauseParserV2 } from './cause.parser.js';
 export { DefaultCauseParser } from './cause.parser.js';
 export {
   XSEMATTRS_AWS_OPERATION,
